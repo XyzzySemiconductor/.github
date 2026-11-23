@@ -35,7 +35,8 @@ A mythical fabless semiconductor company support page. Organized as chip device 
 [(mailer)](ldt_packing%20card.svg)
 [(repo)](https://github.com/XyzzySemiconductor/XS-LDT-01)
 - PB - Kit of 5x: PCBA, Piezo, Led, DipSw, Accel, LDT, Cap, ScrewTerm 
-[(KIT5)](XS-LDT-KIT5.jpeg)
+[(kit)](XS-LDT-KIT5.jpeg)
+[(doc)](https://github.com/XyzzySemiconductor/XS-LDT-01/blob/main/pcb/prod_board_sch.pdf)
 
 #### EFC - Embedded FPGA Chip - SPI interfaced eFPGA for reconfigurable communication
 - 01 - 130um Tiny Tapeout (ihp27x 8x4 pending) 
