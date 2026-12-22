@@ -39,7 +39,7 @@ A mythical fabless semiconductor company support page. Organized as chip device 
 [(doc)](https://github.com/XyzzySemiconductor/XS-LDT-01/blob/main/pcb/prod_board_sch.pdf)
 
 #### EFC - Embedded FPGA Chip - SPI interfaced eFPGA for reconfigurable communication
-- 01 - 130um Tiny Tapeout (ihp27x 8x4 pending) 
+- 01 - 130um Tiny Tapeout (ihp27x 4x4 pending) 
 [(datasheet)](https://github.com/ericpearson1313/tt_fpga_io/blob/main/docs/EFC_Datasheet.pdf)
 [(repo)](https://github.com/ericpearson1313/tt_fpga_io)
 
